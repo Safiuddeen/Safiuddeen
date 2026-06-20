@@ -128,7 +128,7 @@ Salon booking mobile application using Flutter and Spring Boot.
 - 📧 Email: safideen.007@gmail.com
 - 💼 LinkedIn: www.linkedin.com/in/safiuddeen-sadoordeen-a96253208
 - 🐙 GitHub: https://github.com/Safiuddeen
-- 🌐 Portfolio: 
+- 🌐 Portfolio: https://safiuddeen-portfolio.netlify.app/
 ---
 
 <p align="center">
