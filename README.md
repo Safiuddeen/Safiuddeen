@@ -97,6 +97,7 @@ AI-powered recipe recommendation app using Flutter + FastAPI + NLP.
 
 ## 🌐 Portfolio Website
 Modern Angular + Tailwind CSS portfolio website.
+Portfolio: https://safiuddeen-portfolio.netlify.app/
 
 ## 📱 Salon Appointment App
 Salon booking mobile application using Flutter and Spring Boot.
