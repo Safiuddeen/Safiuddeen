@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Safi Deen</h1>
+<h1 align="center">Hi 👋, I'm SAFIUDDEEN</h1>
 
 <h3 align="center">
 Passionate IT Undergraduate | Flutter Developer | Web Developer
